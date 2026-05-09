@@ -15,7 +15,7 @@
 
     2. To run web crawler:
         - required python libraries "requests, beautifulsoup, urllib"
-        - after the dependencies are installed hust run python file in cmd as "python web_crawler.py"
+        - after the dependencies are installed just run python file in cmd as "python web_crawler.py"
 
 - Limitations
 
