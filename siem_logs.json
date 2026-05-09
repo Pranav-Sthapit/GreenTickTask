@@ -1,0 +1,58 @@
+[
+  {
+    "timestamp": "2026-05-05T19:35:10.501Z",
+    "event_type": "info",
+    "source": "application",
+    "host": "DESKTOP-01",
+    "user": "system",
+    "message": "Application started successfully",
+    "severity": 2
+  },
+  {
+    "timestamp": "2026-05-05T19:35:10.540Z",
+    "event_type": "warning",
+    "source": "application",
+    "host": "DESKTOP-01",
+    "user": "system",
+    "message": "Memory usage is high",
+    "severity": 4
+  },
+  {
+    "timestamp": "2026-05-05T19:35:10.541Z",
+    "event_type": "error",
+    "source": "database",
+    "host": "DESKTOP-01",
+    "user": "db_admin",
+    "message": "Database connection failed",
+    "severity": 7
+  },
+  {
+    "timestamp": "2026-05-05T19:36:17.336Z",
+    "event_type": "login_success",
+    "source": "auth_service",
+    "host": "DESKTOP-01",
+    "user": "admin",
+    "ip_address": "127.0.0.1",
+    "message": "User logged in successfully",
+    "severity": 3
+  },
+  {
+    "timestamp": "2026-05-05T19:36:17.337Z",
+    "event_type": "login_failed",
+    "source": "auth_service",
+    "host": "DESKTOP-01",
+    "user": "unknown",
+    "ip_address": "192.168.1.10",
+    "message": "Invalid login attempt",
+    "severity": 6
+  },
+  {
+    "timestamp": "2026-05-05T19:36:17.337Z",
+    "event_type": "critical",
+    "source": "system",
+    "host": "DESKTOP-01",
+    "user": "system",
+    "message": "System crash detected",
+    "severity": 9
+  }
+]
